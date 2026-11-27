@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @iDamZ
-- 🌱 I’m currently learning: Unity
+- 🌱 I’m currently studying ITPS in University of Bari "Aldo Moro"
 - 📫 How to reach me: amodiodamiano99@gmail.com
 - 😄 Pronouns: he/him
 
